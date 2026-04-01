@@ -7,7 +7,8 @@ I’m a **Computer Systems Engineering student** passionate about building stron
 ## 🔧 Skills & Technologies
 - **Programming Languages:** JavaScript, TypeScript, SQL, Python
 - **Data Analysis:** Pandas, NumPy  
-- **Web Development:** Backend development (currently learning through [Boot.dev profile](https://www.boot.dev/u/embarrassedself31))
+- **Web Development:** Backend development
+- [Boot.dev profile](https://www.boot.dev/u/embarrassedself31)
   <p align="left">
   <img src="https://api.boot.dev/v1/users/public/909883bb-15b9-4acc-8ba4-7068865085f3/thumbnail" >
   </p>
@@ -35,8 +36,6 @@ I’m a **Computer Systems Engineering student** passionate about building stron
 - Gaining **practical, hands-on experience** through projects and experimentation
   
 ---
-
-> “Learning by doing is the key to mastering technology.”
 
 <!--
 **AhmadT14/AhmadT14** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
