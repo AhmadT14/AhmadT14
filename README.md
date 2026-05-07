@@ -1,33 +1,35 @@
 # Hi there 👋, I'm Ahmad Tayeh  
 
-I’m a **Computer Systems Engineering student** passionate about building strong technical fundamentals through hands-on learning and practical projects.  
+Computer Systems Engineering student focused on backend development using TypeScript, Node.js, and PostgreSQL. I build backend systems through real-world projects involving APIs, databases.
 
 ---
 
 ## 🔧 Skills & Technologies
-- **Programming Languages:** JavaScript, TypeScript, SQL, Python
+- **Languages:** TypeScript, JavaScript, Python, SQL  
+- **Backend Development:** Node.js, REST APIs, PostgreSQL
+- **Tools:** Git, GitHub, Docker  
 - **Data Analysis:** Pandas, NumPy  
-- **Web Development:** Backend development
 - [Boot.dev profile](https://www.boot.dev/u/embarrassedself31)
   <p align="left">
   <img src="https://api.boot.dev/v1/users/public/909883bb-15b9-4acc-8ba4-7068865085f3/thumbnail" >
   </p>
-- **Analytics Tools:** Google Analytics, Google Search Console  
-- **AI:** Completed **Elements of AI** course via the Tech Pathways MENA Program and participated in webinars and masterclasses on **emerging AI trends and innovative use cases**
 
 ---
 
 ## 💻 Projects
  
-- **Personal Budget API** – Node.js & Express API for managing personal budgets using the envelope budgeting method. Uses **PostgreSQL**. Features CRUD operations, transactions, and fund transfers.
-- **TypeScript Pokedex CLI** – Command-line Pokedex app built with TypeScript and PokeAPI. Features location browsing, Pokémon catching, Pokedex management, and API response caching.
-  
+- **Webhook Processing Service (Zapier-like Event Pipeline)** – TypeScript & Node.js system for processing webhooks asynchronously using PostgreSQL, Docker, and GitHub Actions. Implements job queues, background workers, retries, and subscriber delivery.
+
+- **Blog Aggregator** – Command-line RSS aggregator built with TypeScript and PostgreSQL. Supports feed management, automated RSS parsing, and persistent storage using Drizzle ORM.
+
+- **Pokedex CLI** – Interactive CLI application using TypeScript and PokeAPI. Features location browsing, Pokémon catching, and API caching with a REPL-based architecture.
+
 ---
 
 ## 💼 Internship Experience  
-- Built and deployed a **full-stack website** completely using AI-assisted and Vibe coding tools, including:  
-  - Landing page and administrative content management pages      
-- Contributed to **analytics and reporting tasks** using Google Analytics and Google Search Console
+- Built and deployed a complete full-stack podcast website, featuring a single landing page and administrative content management pages, independently building both the frontend and backend using AI-assisted and Vibe coding tools; the site is live and accessible to users. 
+- Used Google Analytics and Search Console, creating dashboards and spreadsheets for year-over-year performance tracking.  
+- Assisted in collecting and organizing performance metrics for board-level reporting and Participated in weekly team meetings.
   
 ---
 
