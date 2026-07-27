@@ -34,7 +34,7 @@ Computer Systems Engineering student focused on backend development using TypeSc
 ---
 
 ## 🎯 Current Focus
-- Strengthening fundamentals in **backend development** and passionate about **data analysis**
+- Strengthening fundamentals in **backend development**
 - Gaining **practical, hands-on experience** through projects and experimentation
   
 ---
