@@ -19,10 +19,11 @@ Computer Systems Engineering student focused on backend development using TypeSc
 
 ## 💻 Projects
 
-- **Webhook Processing Service** – Asynchronous webhook processing system in TypeScript & Node.js, using PostgreSQL, Docker, and GitHub Actions. Implements job queues, background workers, retry logic (up to 5 attempts) with delivery-attempt auditing, and multi-subscriber payload delivery.
-- **Blog Aggregator** – Command-line RSS aggregator built with TypeScript and PostgreSQL. Supports multi-user feed following, scheduled background polling, and persistent storage via Drizzle ORM.
-- **Chirpy** – RESTful social media API built with TypeScript, featuring user authentication with session/token handling, post creation and retrieval, and metrics tracking middleware for monitoring API usage.
-- **Pokedex CLI** – Interactive CLI built with TypeScript, integrating the PokeAPI. Features location browsing, a randomized Pokémon-catching mechanic, response caching, and a persistent REPL-based interface.
+* Order Fulfillment System – Microservices backend in TypeScript & Node.js, using PostgreSQL, Redis, Docker Compose, and GitHub Actions. Implements independently deployable auth/orders, inventory, and notification services, hybrid REST + Redis Pub/Sub communication, and Redis caching with write-based invalidation.
+* Webhook Processing Service – Asynchronous webhook processing system in TypeScript & Node.js, using PostgreSQL, Docker, and GitHub Actions. Implements job queues, background workers, retry logic (up to 5 attempts) with delivery-attempt auditing, and multi-subscriber payload delivery.
+* Blog Aggregator – Command-line RSS aggregator built with TypeScript and PostgreSQL. Supports multi-user feed following, scheduled background polling, and persistent storage via Drizzle ORM.
+* Chirpy – RESTful social media API built with TypeScript, featuring user authentication with session/token handling, post creation and retrieval, and metrics tracking middleware for monitoring API usage.
+* Pokedex CLI – Interactive CLI built with TypeScript, integrating the PokeAPI. Features location browsing, a randomized Pokémon-catching mechanic, response caching, and a persistent REPL-based interface.
 
 ---
 
