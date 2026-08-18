@@ -5,10 +5,10 @@ Computer Systems Engineering student focused on backend development using TypeSc
 ---
 
 ## 🔧 Skills & Technologies
-- **Languages:** TypeScript, JavaScript, Python, SQL
-- **Backend Development:** Node.js, REST APIs, PostgreSQL
-- **Tools:** Git, GitHub, Docker
-- **Data Analysis:** Pandas, NumPy
+- **Languages:** TypeScript, JavaScript, SQL, Python
+- **Backend & Architecture:** Node.js, Express, REST APIs, Microservices, Redis Pub/Sub
+- **Databases & Tools:** PostgreSQL, Redis, Drizzle ORM, Docker, Docker Compose, Git, GitHub Actions
+- **Spoken Languages:** Arabic, English
 - [Boot.dev profile](https://www.boot.dev/u/embarrassedself31)
 
 <p align="left">
