@@ -1,40 +1,54 @@
 # Hi there 👋, I'm Ahmad Tayeh
 
-Computer Systems Engineering student focused on backend development using TypeScript, Node.js, and PostgreSQL. I build backend systems through real-world projects involving APIs, databases, and asynchronous processing.
+Computer Systems Engineering student and backend developer. I build backend systems in TypeScript and Node.js: REST APIs, event-driven services with message queues, and PostgreSQL databases that stay correct under failures and concurrent requests.
 
 ---
 
-## 🔧 Skills & Technologies
-- **Languages:** TypeScript, JavaScript, SQL, Python
-- **Backend & Architecture:** Node.js, Express, REST APIs, Microservices, Redis Pub/Sub
-- **Databases & Tools:** PostgreSQL, Redis, Drizzle ORM, Docker, Docker Compose, Git, GitHub Actions
-- **Spoken Languages:** Arabic, English
-- [Boot.dev profile](https://www.boot.dev/u/embarrassedself31)
+## 💼 Experience
 
-<p align="left">
-  <img src="https://api.boot.dev/v1/users/public/909883bb-15b9-4acc-8ba4-7068865085f3/thumbnail">
-</p>
+**Backend Development Intern · ASAL Technologies** (2026)
+
+- Built three backend projects from given specifications, with design guidance and code reviews from a senior engineer. Each one is tested, documented, and has Docker and CI on GitHub Actions:
+  - an event-driven support desk with RabbitMQ, a transactional outbox, AI ticket triage and Discord integration
+  - a REST API for contracts and payments, with transactions and row locks so money is never lost or counted twice
+  - a CLI that streams weather-station CSV data into MongoDB and detects weather alerts from configurable rules
+
+**Web & Analytics Intern · Reboot the Future** (2025)
+
+- Built and deployed a full-stack podcast website (landing page and admin content management), handling both frontend and backend with AI-assisted development. The site is live.
+- Updated Google Analytics and Search Console reports, and helped organize performance metrics for board reports.
 
 ---
 
 ## 💻 Projects
 
-* Order Fulfillment System – Microservices backend in TypeScript & Node.js, using PostgreSQL, Redis, Docker Compose, and GitHub Actions. Implements independently deployable auth/orders, inventory, and notification services, hybrid REST + Redis Pub/Sub communication, and Redis caching with write-based invalidation.
-* Webhook Processing Service – Asynchronous webhook processing system in TypeScript & Node.js, using PostgreSQL, Docker, and GitHub Actions. Implements job queues, background workers, retry logic (up to 5 attempts) with delivery-attempt auditing, and multi-subscriber payload delivery.
-* Blog Aggregator – Command-line RSS aggregator built with TypeScript and PostgreSQL. Supports multi-user feed following, scheduled background polling, and persistent storage via Drizzle ORM.
-* Chirpy – RESTful social media API built with TypeScript, featuring user authentication with session/token handling, post creation and retrieval, and metrics tracking middleware for monitoring API usage.
-* Pokedex CLI – Interactive CLI built with TypeScript, integrating the PokeAPI. Features location browsing, a randomized Pokémon-catching mechanic, response caching, and a persistent REPL-based interface.
+- **[Smart Support Desk](https://github.com/AhmadT14/support-desk-api)**: event-driven support desk API with Express, PostgreSQL, RabbitMQ and TypeORM. Transactional outbox, idempotent consumers and dead letters; AI triage with Gemini and a keyword fallback in Arabic and English; skill-based assignment, SLA tracking, Discord intake and alerts, and a live Server-Sent Events stream.
+- **[Contracts REST API](https://github.com/AhmadT14/contracts-rest-api)**: REST API for a freelance platform with Fastify, PostgreSQL, TypeORM and Zod. Job payments run in one transaction with row locks, ownership checks live in the SQL, and analytics are single SQL queries.
+- **[Weather Alert System](https://github.com/AhmadT14/weather-alert-cli)**: TypeScript CLI that streams weather-station CSV data into MongoDB, validates every row with Zod, and detects 16 types of weather alerts from configurable rules.
+
+**Earlier projects:** [Webhook Processing Service](https://github.com/AhmadT14/Webhook_Project) (job queues, workers and retries) · [Chirpy](https://github.com/AhmadT14/Chirpy) (REST API with authentication) · [Blog Aggregator](https://github.com/AhmadT14/Blog_Aggregator) (RSS aggregator CLI) · [Pokedex](https://github.com/AhmadT14/TypeScript_Pokedex) (REPL CLI with caching)
 
 ---
 
-## 💼 Internship Experience
+## 🔧 Skills
 
-- Built and deployed a full-stack podcast website, including a landing page and admin content management pages, independently handling both frontend and backend using AI-assisted and vibe coding tools; the site is live and accessible to users.
-- Used Google Analytics and Search Console to build dashboards and spreadsheets for year-over-year performance tracking.
-- Assisted in collecting and organizing performance metrics for board-level reporting and participated in weekly team meetings.
+- **Languages:** TypeScript, JavaScript, SQL, Python
+- **Backend:** Node.js, Express, Fastify, REST APIs, JWT authentication, Zod, Server-Sent Events
+- **Messaging and async:** RabbitMQ, job queues and background workers, transactional outbox
+- **Databases:** PostgreSQL, MongoDB, Redis, TypeORM, Drizzle ORM
+- **Testing and DevOps:** Vitest, Docker, Docker Compose, GitHub Actions, Git
+- **Integrations:** LLM APIs (Gemini), Discord API, webhooks
+- **Spoken languages:** Arabic, English
 
 ---
 
 ## 🎯 Current Focus
-- Strengthening fundamentals in **backend development**
-- Gaining **practical, hands-on experience** through projects and experimentation
+
+- Building reliable event-driven backends: message queues, idempotency and failure handling
+- Open to backend developer roles
+
+---
+
+## 📫 Contact
+
+[LinkedIn](https://www.linkedin.com/in/ahmad-tayeh) · [ahmad.tayeh124@gmail.com](mailto:ahmad.tayeh124@gmail.com)
