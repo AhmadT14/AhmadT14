@@ -42,13 +42,6 @@ Computer Systems Engineering student and backend developer. I build backend syst
 
 ---
 
-## 🎯 Current Focus
-
-- Building reliable event-driven backends: message queues, idempotency and failure handling
-- Open to backend developer roles
-
----
-
 ## 📫 Contact
 
 [LinkedIn](https://www.linkedin.com/in/ahmad-tayeh) · [ahmad.tayeh124@gmail.com](mailto:ahmad.tayeh124@gmail.com)
